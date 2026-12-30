@@ -17,6 +17,12 @@
   ],
   "author": "Blake",
   "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://github.com/blakecyze/sherbet-icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blakecyze/sherbet-icons.git"
+  },
+  "bugs": "https://github.com/blakecyze/sherbet-icons/issues",
   "type": "module",
   "files": [
     "dist",

@@ -154,6 +154,10 @@ Loaders and working states keep moving while they show. Endings play their click
 - **Give long waits a stop button.** Movement that starts by itself and lasts over five seconds beside other content needs a way to stop it (WCAG 2.2.2).
 - **Reduced motion** is respected everywhere. A busy icon fades slowly instead of moving, and the animated files stay still.
 
+## Something wrong or missing?
+
+[Open an issue](https://github.com/blakecyze/sherbet-icons/issues) to report a problem or ask for an icon. For a motion that looks wrong, say which icon and which browser. This repo is built from another one, so pull requests can't be merged here.
+
 ## Licence
 
 Free to use in personal and commercial work, with no credit needed. You may not modify, repackage, redistribute or sell the icons themselves. The settings above are yours to change as you like. The full terms are in [LICENSE.md](LICENSE.md).
