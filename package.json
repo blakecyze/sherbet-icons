@@ -1,0 +1,75 @@
+{
+  "name": "sherbet-icons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Colourful duotone icons that act out what they mean.",
+  "keywords": [
+    "icons",
+    "icon-set",
+    "animated-icons",
+    "svg",
+    "svg-icons",
+    "duotone",
+    "react",
+    "web-components",
+    "loaders",
+    "spinner"
+  ],
+  "author": "Blake",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "files": [
+    "dist",
+    "svg",
+    "svg-light",
+    "svg-dark",
+    "svg-animated"
+  ],
+  "sideEffects": [
+    "./dist/element.js",
+    "./dist/all.js",
+    "./dist/cdn.js",
+    "./dist/engine-*.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./react/core": {
+      "types": "./dist/react/core.d.ts",
+      "default": "./dist/react/core.js"
+    },
+    "./react/*": "./dist/react/icons/*.js",
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "default": "./dist/element.js"
+    },
+    "./states": {
+      "types": "./dist/swap.d.ts",
+      "default": "./dist/swap.js"
+    },
+    "./all": "./dist/all.js",
+    "./icons/*": {
+      "types": "./dist/icons/icon.d.ts",
+      "default": "./dist/icons/*.js"
+    },
+    "./svg/*": "./svg/*",
+    "./svg-light/*": "./svg-light/*",
+    "./svg-dark/*": "./svg-dark/*",
+    "./catalog.json": "./dist/catalog.json",
+    "./svg-animated/*": "./svg-animated/*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

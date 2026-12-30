@@ -1,0 +1,1 @@
+import{a as t,b as r}from"./engine-BUGAHLQZ.js";import"./engine-C7AEGVML.js";var s=new Set,i=new URL("./icons/",import.meta.url);t(o=>{!/^[a-z0-9-]+$/.test(o??"")||s.has(o)||(s.add(o),import(`${i}${o}.js`).then(e=>r(e.default),()=>console.warn(`sherbet-icons: could not load "${o}"`)))});export{r as register};
