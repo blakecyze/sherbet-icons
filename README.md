@@ -22,6 +22,8 @@
 - **Yours to tune.** Size, colour, tint and speed, for one icon or the whole app.
 - **Light and dark** colours are built in.
 
+> **Not on npm yet.** The first release is coming soon. Until then, `npm install github:blakecyze/sherbet-icons` gets you the same package, and the files below are ready to download. The script tag starts working with the release.
+
 ## Pick your way in
 
 | You have | Use |
