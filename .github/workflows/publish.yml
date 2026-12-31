@@ -1,0 +1,32 @@
+# Checks the package on every push. A GitHub release also sends it to npm, with no password kept here: npm trusts this file, by its name.
+name: Publish
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, package-manager-cache: false }
+      - run: node .github/check.mjs
+  publish:
+    needs: check
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, registry-url: "https://registry.npmjs.org", package-manager-cache: false }
+      - name: Send it to npm, unless this version is there already
+        run: |
+          v=$(node -p "require('./package.json').version")
+          if [ -n "$(npm view "sherbet-icons@$v" version 2>/dev/null)" ]; then echo "$v is on npm already"; else npm publish; fi
